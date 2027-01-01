@@ -34,12 +34,12 @@ If you do **not** use a custom domain, the site is served from a sub-path (`/kga
 
 - **Contact address.** `hallo@kgalagadi.nl` appears in the footer (`index.html`) and in `js/main.js` (`MAIL_TO`). Replace it with a real mailbox.
 - **Sign-up form.** GitHub Pages has no server, so by default the form opens the visitor's own e-mail app with the request filled in. Some visitors (webmail users, phones without a mail app) will not get further. A more reliable option is a free form service such as Formspree: create a form there, paste its URL into `FORM_ENDPOINT` at the top of the form section in `js/main.js`, and requests then arrive in your inbox directly.
-- **Trip details** that were still open when the site was written: the group size (the page says maximum 10 travellers, 5 cars, going ahead from 6), the price of 4.500 euro per person sharing, exactly what the price includes (fuel, park fees, meals and insurance are not mentioned on the page), and the travel dates.
-- **Legal and trust pages.** For a Dutch travel company you will need terms and conditions, a privacy statement, your KvK number and the travel guarantee information (SGR or equivalent) in the footer before you take bookings.
+- **Trip details** that are still open: the exact departure date in September 2028, the price (the page currently says “Richtprijs volgt”), what is included for park fees and meals, the driver minimum age, payment and cancellation terms, the insolvency guarantee, the company registration number, the address, the phone number, and the WhatsApp / call-back contact.
+- **Legal and trust pages.** For a Dutch travel company you will need terms and conditions, a privacy statement, your registration number and the travel guarantee information in the footer before you take bookings. Until then the form is a non-binding interest list only.
 
 ## About the photos
 
-- All photos are your own; they have been resized and converted to WebP so the page loads quickly. The originals are not included, so keep them safe.
+- The current photos have been resized and converted to WebP so the page loads quickly. The originals are not included, so keep them safe. Image rights for the published photos still need to be checked before launch. Placeholder slots are on the page for Sossusvlei/Deadvlei, Fish River Canyon, Augrabies Falls, and a photo of the hosts.
 - **Privacy edits.** The car number plates and the name printed on a child's shirt were blurred in the published copies. Please look through every photo that shows people and make sure everyone pictured (or their parents, for children) is happy to appear on a public website.
 - **Swapping or adding photos.** Put a new image in `img/` (WebP or JPG, about 1200 to 1600 px wide is plenty) and change the `src` in `index.html`. Always update the `alt` text as well: it describes the photo for screen readers and search engines.
 - **Stock photos.** If you add stock photos of the Kgalagadi later, use a source whose licence allows commercial use (for example Unsplash, Pexels, or Wikimedia Commons images with a CC BY or CC0 licence) and give credit where the licence asks for it. A short "Fotocredits" line in the footer is enough.
@@ -51,5 +51,5 @@ The page loads its fonts (Archivo, IBM Plex Mono, Source Sans 3) from Google Fon
 ## Editing tips
 
 - All colours and fonts are CSS variables at the top of `css/style.css` (`--night`, `--dune`, `--ember`, ...).
-- Texts are normal HTML in `index.html`. The 15 days of the route are the `<article class="day">` blocks; the map highlights the place named in `data-place`.
+- Texts are normal HTML in `index.html`. The 17 days of the route are the `<article class="day">` blocks; the map highlights the place named in `data-place`.
 - The logo files in `logo/` are SVG: they scale to any size, so they can go on the mug and on printed material as they are.
